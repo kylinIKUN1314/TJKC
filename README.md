@@ -1,5 +1,12 @@
-# leleo-home-page 个人主页
+# IKUN-home-page 个人主页
 
+
+![屏幕截图_2-11-2025_18431_edty blog7788 xyz](https://github.com/user-attachments/assets/7a65304d-572d-4afd-960c-1b6a657392fd)
+
+## 演示地址
+[在线演示](https://edty.blog7788.xyz/)
+
+# leleo-home-page 个人主页
 ## 目录
 - [项目简介](#项目简介)
 - [功能特性](#功能特性)  
